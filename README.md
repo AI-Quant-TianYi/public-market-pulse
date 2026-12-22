@@ -19,6 +19,8 @@
 
 本开源看板为免费公开演示，用于公开行情数据监控与自动化分析。完整可配置的多通道告警（飞书 / 钉钉 / 企业微信）、CSV / SQLite 历史归档与回测分析 Python 模板工具包，同步发布在爱发电主页。
 
+- 云服务器 24 小时部署教程：[docs/deploy-on-cloud.md](docs/deploy-on-cloud.md)
+
 ### 功能
 - **多数据源**：Binance 现货、OKX 现货与永续、CoinGecko 聚合价；任一数据源失败自动降级（Binance 主站不可用时切换 `data-api.binance.vision`，再降级到 OKX / CoinGecko）。
 - **指标**：价格、24h 涨跌幅、7d 涨跌幅、24h 振幅、24h 实现波动率（1h 对数收益标准差 × √24）、24h 成交额、跨数据源价差（bp）、OKX 永续当期资金费率、48h 走势迷你图。
