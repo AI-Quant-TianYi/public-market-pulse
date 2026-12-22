@@ -14,6 +14,11 @@
 
 **Public Market Pulse** 是一个零成本、无需 API Key 的开源行情监控看板：GitHub Actions 每小时拉取公开市场数据，计算指标并生成静态 HTML，由 GitHub Pages 托管展示。
 
+### 创作者主页与模板支持
+作者（10年老QR）已入驻爱发电：[https://ifdian.net/a/aiquanttianyi](https://ifdian.net/a/aiquanttianyi)
+
+本开源看板为免费公开演示，用于公开行情数据监控与自动化分析。完整可配置的多通道告警（飞书 / 钉钉 / 企业微信）、CSV / SQLite 历史归档与回测分析 Python 模板工具包，同步发布在爱发电主页。
+
 ### 功能
 - **多数据源**：Binance 现货、OKX 现货与永续、CoinGecko 聚合价；任一数据源失败自动降级（Binance 主站不可用时切换 `data-api.binance.vision`，再降级到 OKX / CoinGecko）。
 - **指标**：价格、24h 涨跌幅、7d 涨跌幅、24h 振幅、24h 实现波动率（1h 对数收益标准差 × √24）、24h 成交额、跨数据源价差（bp）、OKX 永续当期资金费率、48h 走势迷你图。
@@ -50,6 +55,11 @@ python src/build_site.py       # -> docs/index.html
 ## English
 
 **Public Market Pulse** is a zero-cost, key-less open-source market dashboard. A GitHub Actions cron job fetches public market data every hour, computes indicators and renders a static HTML page served by GitHub Pages.
+
+### Creator page and template support
+The author (10-year QR) is on Afdian: [https://ifdian.net/a/aiquanttianyi](https://ifdian.net/a/aiquanttianyi)
+
+This open-source dashboard is a free public demo for public market-data monitoring and automated analysis. The configurable multi-channel alert pack (Feishu / DingTalk / WeCom), CSV/SQLite history archive, and backtest-analysis Python templates are published on the same Afdian page.
 
 ### Highlights
 - **Multiple public sources**: Binance spot, OKX spot & perpetual swaps, CoinGecko aggregated prices, with automatic fallback (Binance → `data-api.binance.vision` → OKX / CoinGecko).
